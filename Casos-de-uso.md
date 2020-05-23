@@ -1,4 +1,6 @@
-[imagen]
+
+
+![Diagrama de caso de uso](https://raw.githubusercontent.com/nicolastpi01/Streaming-Documentacion/master/Diagramas/Diagrama%20de%20caso%20de%20uso.png)
 
 ## Subir videos: Usuario Registrado debe proporcionar
 * Nombre
