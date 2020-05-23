@@ -2,7 +2,7 @@
 
 * `git`
 * `nodeJs 10.16+`
-* `netCore 3.0.1+`
+* `netCore 3.1.4+`
 * `MySQL Server 8.0.19+`
 * `Pomelo.EntityFrameworkCore.MySql 3.1.1`
 * `Pomelo.EntityFrameworkCore.MySql.Design 1.1.2`
