@@ -2,8 +2,8 @@
 
 * `git`
 * `nodeJs 10.16+`
+* `netCore 3.0.1+`
 * `MySQL Server 8.0.19+`
-* `MySQL For Visual Studio 1.2.9`
 * `Pomelo.EntityFrameworkCore.MySql 3.1.1`
 * `Pomelo.EntityFrameworkCore.MySql.Design 1.1.2`
 * `ShouldBy Assertion Framework 3.0.2`
