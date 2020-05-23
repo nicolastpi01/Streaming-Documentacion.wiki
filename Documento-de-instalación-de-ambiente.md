@@ -1,4 +1,4 @@
-# Como instalar: 
+# Software: 
 
 * git: > 2 vrs
 * nodeJs: > 10.16 vrs 
