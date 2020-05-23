@@ -1,4 +1,4 @@
-# **Como instalar: **
+# Como instalar: 
 
 * Saraza1  
 * Saraza1
