@@ -1,4 +1,4 @@
-# Software: 
+# Software requerido: 
 
 * `git`
 * `nodeJs 10.16+`
