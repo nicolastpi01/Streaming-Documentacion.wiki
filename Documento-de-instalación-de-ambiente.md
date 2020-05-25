@@ -26,3 +26,11 @@
 > 2. SQLPASS: 'password'
 > 3. DATABASENAME: 'nombre de la bd'
 * Ir al archivo: _MediaContextDesignFactory.cs_ y agregar su propia cadena de conexión en la siguiente linea:  `.UseMySql("server = localhost; user id = 'su usuario'; password='su password'; persistsecurityinfo = True; database = 'su nombre de base de datos'; allowuservariables = True");`
+* Levantar el servicio mysql y crear la bd.
+* Desde la raiz del proyecto ejecutar los comandos: `dotnet ef migrations add InitialCreate` & `dotnet ef database update` . Antes va a necesitar instalar dotnet entityFramework, lo haremos de manera global, como se indica en: [dotnet ef as a global tool](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet)  Se generara una carpeta "Migrations" en la raíz del proyecto.
+* Agregar la ruta de los videos en el archivo .env
+> 1. video1 = Movies/small.mp4
+> 2. video2 = Movies/SampleVideo_1280x720_10mb.mp4
+> 3. video3 = Movies/1280.mp4
+> 4. video4 = Movies/SampleVideo_1280x720_5mb.mp4
+* Desde la raiz del proyecto ejecutamos: `dotnet run` Se generaran los esquemas de las tablas con datos, y por medio de algún cliente http, por ejemplo Curl, se podrán hacer algunas consultas.
